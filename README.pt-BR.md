@@ -1,18 +1,44 @@
 # Gestão de Eficiência
 
+![JavaScript](https://img.shields.io/badge/JavaScript-16324F?style=flat-square) ![Python](https://img.shields.io/badge/Python-096B66?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-365B89?style=flat-square)
+
 **Demonstração:** Simulação local com dados sintéticos; servidor local opcional.
 
-**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/production-efficiency-management/actions)
+[English](README.md) · [GitHub Actions](https://github.com/pedrodenadai29/production-efficiency-management/actions)
 
 ## Visão geral
 
 Sistema web de apoio à gestão de eficiência e capacidade produtiva, com visões gerencial e operacional, cadastros industriais, importações, apontamentos e movimentações de colaboradores entre setores.
+
+## Exemplo ilustrativo
+
+Uma meta em unidades precisa ser traduzida em carga de trabalho antes de decidir sobre reforço de pessoal. Use o tempo de roteiro na mesma unidade da capacidade disponível.
+
+| Situação | Como interpretar |
+| --- | --- |
+| 120 peças a 6 minutos de mão de obra por peça | A carga teórica é de 720 minutos, ou 12 horas de trabalho. |
+| Duas pessoas com 7 horas disponíveis cada | A carga equivale a 85,7% das 14 horas disponíveis. Confira separadamente as restrições de máquina. |
+
+## Demonstração visual
+
+![Prévia de Gestão de Eficiência](https://raw.githubusercontent.com/pedrodenadai29/pedrodenadai29/f6f7206f326c75eed7453d5fefc416accbfad204/docs/previews/eficiencia.jpg)
 
 ## Como investigar uma meta em risco?
 
 1. Selecione fábrica, setor, produto e período. Compare a meta com a produção realizada e confira os tempos de roteiro utilizados na análise.
 2. Examine capacidade e mão de obra no mesmo período. Se houver necessidade de reforço, consulte ofertas ou registre uma solicitação de transferência.
 3. Acompanhe o aceite e a liberação no histórico antes de contar com o reforço. Compare o resultado operacional com a visão gerencial usando os mesmos filtros.
+
+## Fluxo de trabalho
+
+```mermaid
+flowchart TD
+    A["Produção"] --> C["Análise"]
+    B["Roteiros"] --> C
+    D["Capacidade"] --> C
+    E["Meta"] --> C
+    F["Equipe"] --> C
+```
 
 **Para explorar o código** · [index.html](index.html)
 
