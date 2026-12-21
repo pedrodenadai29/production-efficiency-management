@@ -1,16 +1,38 @@
 # Production Efficiency Management
 
+![JavaScript](https://img.shields.io/badge/JavaScript-16324F?style=flat-square) ![Python](https://img.shields.io/badge/Python-096B66?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-365B89?style=flat-square)
+
 [Português (Brasil)](README.pt-BR.md) · [Automated checks](https://github.com/pedrodenadai29/production-efficiency-management/actions) · [Visual portfolio](https://github.com/pedrodenadai29/pedrodenadai29/blob/main/docs/portfolio-previews.md)
 
 ## Overview
 
 Industrial management platform for production efficiency, capacity, workforce allocation and operational decision support. The local simulation uses synthetic data.
 
+## Worked example
+
+Convert unit targets into workload before deciding whether to transfer staff. Match routing time units to available labor capacity.
+
+| Scenario | How to read it |
+| --- | --- |
+| 120 parts at 6 labor minutes each | Theoretical workload is 720 minutes, or 12 labor hours. |
+| Two people with 7 available hours each | Workload represents 85.7% of 14 available hours. Check equipment constraints separately. |
+
 ## How do I investigate a target at risk?
 
 1. Select the plant, department, product and period. Compare actual output with the target and check the routing times used in the analysis.
 2. Review capacity and staffing for the same period. If additional staff are needed, check offers or submit a transfer request.
 3. Check acceptance and release in the transfer history before counting on extra staff. Compare operational and management views using matching filters.
+
+## Workflow
+
+```mermaid
+flowchart TD
+    A["Output"] --> C["Analysis"]
+    B["Routings"] --> C
+    D["Capacity"] --> C
+    E["Target"] --> C
+    F["Staffing"] --> C
+```
 
 **Explore the code** · [index.html](index.html)
 
@@ -48,5 +70,3 @@ The shared mode uses HttpOnly session cookies and server-side authorization; loc
 ## Project documentation
 
 [Project context](PROJECT_CONTEXT.md) · [Changelog](CHANGELOG.md) · [Import guide](docs/IMPORTACOES.md) · [Security](SECURITY.md)
-
-For configuration details and limitations in Portuguese, see [README.pt-BR.md](README.pt-BR.md).
