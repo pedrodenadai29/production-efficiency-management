@@ -1,12 +1,20 @@
 # Gestão de Eficiência
 
-**Demonstração:** Simulação local com dados sintéticos; servidor local opcional. · **Baseline:** E102
+**Demonstração:** Simulação local com dados sintéticos; servidor local opcional.
 
 **Validações:** [GitHub Actions](https://github.com/pedrodenadai29/production-efficiency-management/actions)
 
 ## Visão geral
 
 Sistema web de apoio à gestão de eficiência e capacidade produtiva, com visões gerencial e operacional, cadastros industriais, importações, apontamentos e movimentações de colaboradores entre setores.
+
+## Como investigar uma meta em risco?
+
+1. Selecione fábrica, setor, produto e período. Compare a meta com a produção realizada e confira os tempos de roteiro utilizados na análise.
+2. Examine capacidade e mão de obra no mesmo período. Se houver necessidade de reforço, consulte ofertas ou registre uma solicitação de transferência.
+3. Acompanhe o aceite e a liberação no histórico antes de contar com o reforço. Compare o resultado operacional com a visão gerencial usando os mesmos filtros.
+
+**Para explorar o código** · [index.html](index.html)
 
 ## Funcionalidades
 
