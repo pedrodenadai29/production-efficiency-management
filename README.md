@@ -4,7 +4,15 @@
 
 ## Overview
 
-Industrial management platform for production efficiency, capacity, workforce allocation and operational decision support. Public reference baseline: E102; local simulation uses synthetic data.
+Industrial management platform for production efficiency, capacity, workforce allocation and operational decision support. The local simulation uses synthetic data.
+
+## How do I investigate a target at risk?
+
+1. Select the plant, department, product and period. Compare actual output with the target and check the routing times used in the analysis.
+2. Review capacity and staffing for the same period. If additional staff are needed, check offers or submit a transfer request.
+3. Check acceptance and release in the transfer history before counting on extra staff. Compare operational and management views using matching filters.
+
+**Explore the code** · [index.html](index.html)
 
 ## Features
 
@@ -41,4 +49,4 @@ The shared mode uses HttpOnly session cookies and server-side authorization; loc
 
 [Project context](PROJECT_CONTEXT.md) · [Changelog](CHANGELOG.md) · [Import guide](docs/IMPORTACOES.md) · [Security](SECURITY.md)
 
-The original Portuguese documentation is preserved in [README.pt-BR.md](README.pt-BR.md), including additional configuration details and limitations.
+For configuration details and limitations in Portuguese, see [README.pt-BR.md](README.pt-BR.md).
